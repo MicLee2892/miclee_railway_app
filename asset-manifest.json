@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/miclee_railway_app/static/css/main.f8815086.css",
+    "main.js": "/miclee_railway_app/static/js/main.87c81769.js",
+    "static/js/453.02d89e48.chunk.js": "/miclee_railway_app/static/js/453.02d89e48.chunk.js",
+    "static/media/Railway.gif": "/miclee_railway_app/static/media/Railway.8b139805920e0d8cfce6.gif",
+    "index.html": "/miclee_railway_app/index.html",
+    "main.f8815086.css.map": "/miclee_railway_app/static/css/main.f8815086.css.map",
+    "main.87c81769.js.map": "/miclee_railway_app/static/js/main.87c81769.js.map",
+    "453.02d89e48.chunk.js.map": "/miclee_railway_app/static/js/453.02d89e48.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8815086.css",
+    "static/js/main.87c81769.js"
+  ]
+}
